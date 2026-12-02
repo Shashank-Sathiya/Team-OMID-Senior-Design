@@ -35,13 +35,16 @@
 - [API Contract](api-contract.md)
 
 ## 3. Meeting Notes
-> **[PLACEHOLDER: Paste chronological team sync and advisor meeting notes (dates, attendees, decisions, action items) here or link individual notes in a `meetings/` folder.]**
 
-### Advisor Check-In Notes (Dr. Mohsen Rezayat)
-- We started 
+Weekly check-ins started in Week 4 of the Fall 2026 Semester
 
-### Weekly Team Sync Notes
-- > **[PLACEHOLDER: Link powerpoints here. Or convert them to markdown. whatever floats your boat.]**
+- [Week 4](meetings/Week%204.pdf)
+- [Week 5](meetings/Week%205.pdf)
+- [Week 6](meetings/Week%206.pdf)
+- [Week 7](meetings/Week%207.pdf)
+- [Week 8](meetings/Week%208.pdf)
+- [Week 9](meetings/Week%209.pdf)
+- [Week 10](meetings/Week%2010.pdf)
 
 ## 4. Evidence of 45 Hours of Effort per Member
 > **[PLACEHOLDER: Insert detailed time logs, commit/PR/artifact links, and signed hour summaries demonstrating at least 45 hours of effort per team member.]**
