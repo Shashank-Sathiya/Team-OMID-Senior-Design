@@ -51,7 +51,7 @@ Weekly check-ins started in Week 4 of the Fall 2026 Semester
 
 | Team Member | Target Minimum | Logged Hours (Placeholder) | Supporting Evidence Links / Artifacts |
 | :--- | :--- | :--- | :--- |
-| Kyle Russell | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
+| Kyle Russell | 45.0 hrs | `> **48.0 hrs**` | [Design Notebook](notebooks/russell_notebook.md) |
 | Shashank Sathiyanarayanan | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
 | Jaxon Polo | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
 | Arleen Monteiro | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
