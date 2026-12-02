@@ -48,15 +48,14 @@ Weekly check-ins started in Week 4 of the Fall 2026 Semester
 - [Week 10](meetings/Week%2010.pdf)
 
 ## 4. Evidence of 45 Hours of Effort per Member
-> **[PLACEHOLDER: Insert detailed time logs, commit/PR/artifact links, and signed hour summaries demonstrating at least 45 hours of effort per team member.]**
 
 | Team Member | Target Minimum | Logged Hours (Placeholder) | Supporting Evidence Links / Artifacts |
 | :--- | :--- | :--- | :--- |
-| Kyle Russell | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT COMMITS / C1 ARTIFACTS / LOG LINK]**` |
-| Shashank Sathiyanarayanan | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT COMMITS / C2 & G1–G4 ARTIFACTS / LOG LINK]**` |
-| Jaxon Polo | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT COMMITS / C3 ARTIFACTS / LOG LINK]**` |
-| Arleen Monteiro | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT COMMITS / C4 & GATE ARTIFACTS / LOG LINK]**` |
-| Nyla Spencer | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT COMMITS / C5, G2 & QA ARTIFACTS / LOG LINK]**` |
+| Kyle Russell | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
+| Shashank Sathiyanarayanan | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
+| Jaxon Polo | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
+| Arleen Monteiro | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
+| Nyla Spencer | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
 
 ## 5. Attribution
 
