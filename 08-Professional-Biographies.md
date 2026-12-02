@@ -2,12 +2,11 @@
 
 > **[PLACEHOLDER: Insert full individual biographies and links/photos if desired. Roster and baseline roles from project artifacts are recorded below.]**
 
-## Kyle Russell
+## [Kyle Russell](bios/kyle-russell-biography.md)
 - **Role:** Data and Knowledge Pipeline Lead (`C1` Knowledge Sources)
 - **Contact:** `russek5@mail.uc.edu`
-- **Biography:** > **[PLACEHOLDER: Insert Kyle Russell's full professional biography here.]**
 
-## Shashank Sathiyanarayanan
+## [Shashank Sathiyanarayanan](bios/Professional-Biography-sathiysk.md)
 - **Role:** LangGraph Orchestration Lead (`C2` OPV Agent Orchestrator; `G1`, `G3`, `G4`)
 - **Contact:** `sathiysk@mail.uc.edu`
 - **Biography:** > **[PLACEHOLDER: Insert Shashank Sathiyanarayanan's full professional biography here.]**
