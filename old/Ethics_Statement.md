@@ -92,24 +92,15 @@ The same register is in [NOTICE.md](NOTICE.md). Source links identify upstream p
 
 > “Generative AI tools may be used for drafting and code assistance but not for the design decisions or written analysis that are assessed in this course.”
 
-| Tool | Used by | Task | Column | How verified |
+"Generative AI tools may be used for drafting and code assistance but not for the design decisions or written analysis that are assessed in this course."
+
+| **Tool** | **Used by** | **Task** | **Column** | **How verified** |
 | --- | --- | --- | --- | --- |
 | ChatGPT / Codex | Shashank Sathiyanarayanan | Requested this draft, source inventory, history scan and PDF preparation. | Generally OK for drafting and tooling | Source checks documented. Member and component review pending. |
 | ChatGPT / Codex | Shashank Sathiyanarayanan | Draft includes suggested consent/retention settings, access checks and license dispositions. | Not a substitute for assessed analysis | Team supplies independent reasoning and dated evidence before signing. |
-| Pending | Kyle Russell | Member response pending | Pending | Awaiting member verification. |
+| Google Gemini | Kyle Russell | Assistance building canonicalization script for the database | Generally OK for code assistance | Code was validated to see if it runs correctly, and judged by a sample of the database that was done by hand. |
 | Pending | Shashank Sathiyanarayanan | Other uses, including earlier deliverables, require individual confirmation | Pending | Member to reconcile prior use and verification. |
-| Pending | Jaxon Polo | Member response pending | Pending | Awaiting member verification. |
+| Claude (Anthropic) | Jaxon Polo | Checked the team's assignments against requirements and rubric. Assisted with drafting of revised versions with formatting fixes/suggestions. | Generally OK for drafting and tooling | Compared the revision against the team’s original to confirm nothing relevant changed and checked requirements coverage against the assignment text. The team revised any wording that needed it. The test design, thresholds, and rationale are the team’s own. |
+| Claude (Anthropic) | Jaxon Polo | Code assistance for Generate and Validate scripts: boilerplate for functions and debugging. | Generally OK for code assistance | Read and understood all generated code. Confirmed it works as intended by passing unit tests. |
 | Pending | Arleen Monteiro | Member response pending | Pending | Awaiting member verification. |
 | Pending | Nyla Spencer | Member response pending | Pending | Awaiting member verification. |
-
-Each member signs only after reviewing their disclosure and confirming that the architecture, data model, priorities and design rationale were the team’s own.
-
-Kyle Russell ____________________ Date __________
-
-Shashank Sathiyanarayanan ____________________ Date __________
-
-Jaxon Polo ____________________ Date __________
-
-Arleen Monteiro ____________________ Date __________
-
-Nyla Spencer ____________________ Date __________
