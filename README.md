@@ -13,7 +13,7 @@
 | 3       | [User Stories and Design Diagrams](03-User-Stories-and-Design-Diagrams.md) | Stakeholders, user stories, D0/D1/D2 diagrams, conventions, component purposes, and traceability matrix |
 | 4       | [Project Tasks and Timeline](04-Project-Tasks-and-Timeline.md)             | Tasks T1–T25, milestones H1–H6 / M1–M13, protected blocks, effort matrix, and risks R1–R10   |
 | 5       | [ABET Concerns Essay](05-ABET-Concerns-Essay.md)                           | Economic, environmental, security, legal, ethical, and licensing considerations              |
-| 6       | [PPT Slideshow](06-PPT-Slideshow.md)                                       | Presentation outline and slide deck placeholders                                             |
+| 6       | [PPT Slideshow](06-PPT-Slideshow.pdf)                                       | Presentation outline and slide deck placeholders                                             |
 | 7       | [Self-Assessment Essays](07-Self-Assessment-Essays.md)                     | Individual team member self-assessment placeholders                                          |
 | 8       | [Professional Biographies](08-Professional-Biographies.md)                 | Team and advisor roster and biography placeholders                                           |
 | 9       | [Budget](09-Budget.md)                                                     | Expenses to date, prototype budget constraints, and donated/provided item placeholders       |
