@@ -152,6 +152,28 @@ Package for Chemical Property Prediction},
   primaryClass  = {cond-mat.mtrl-sci},
   doi           = {10.48550/arXiv.2511.19500}
 }
+
+@article{zhu2026efficiency,
+  author  = {Zhu, Juan and Chen, Haiyang and Zhang, Rui and Zhu, Xiaozhang and Sun, Yanming and Gao, Feng and Li, Yongfang and Li, Yaowen},
+  title   = {Efficiency, stability and scalable deployment of organic photovoltaics},
+  journal = {Nature Reviews Clean Technology},
+  year    = {2026},
+  month   = jul,
+  doi     = {10.1038/s44359-026-00202-0},
+  url     = {https://doi.org/10.1038/s44359-026-00202-0}
+}
+
+@article{han2026pathways,
+  author  = {Han, Jianhua and Xu, Han and Corzo, Daniel and Sharma, Anirudh and Baran, Derya},
+  title   = {Pathways to commercially viable organic photovoltaic materials},
+  journal = {Nature Materials},
+  volume  = {25},
+  pages   = {725--736},
+  year    = {2026},
+  month   = may,
+  doi     = {10.1038/s41563-026-02501-0},
+  url     = {https://doi.org/10.1038/s41563-026-02501-0}
+}
 ```
 
 ### 5.3 Source-to-Usage Matrix
