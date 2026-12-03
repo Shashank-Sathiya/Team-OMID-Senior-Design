@@ -55,7 +55,7 @@ Weekly check-ins started in Week 4 of the Fall 2026 Semester
 | Shashank Sathiyanarayanan | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
 | Jaxon Polo | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
 | Arleen Monteiro | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
-| Nyla Spencer | 45.0 hrs | `> **[INSERT HOURS]**` | `> **[INSERT EVIDENCE]**` |
+| Nyla Spencer | 45.0 hrs | `> **45.5 hrs**` | [Design Notebook](notebooks/spencer_notebook.md)|
 
 ## 5. Attribution
 
